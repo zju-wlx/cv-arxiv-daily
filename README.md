@@ -1,4 +1,4 @@
-## Updated on 2026.11.30
+## Updated on 2026.12.01
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -12,6 +12,16 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-30**|**Harness $^2$ : Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation**|Zekai Li et.al.|[2611.41846](http://arxiv.org/abs/2611.41846)|null|
+|**2026-11-30**|**Robot-to-Robot Transfer of Public VLA Checkpoints: Policy-Specific Failure Modes and Training-Free Corrections**|Jae Hun Hwang et.al.|[2611.41730](http://arxiv.org/abs/2611.41730)|null|
+|**2026-11-30**|**WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception**|Yutian Zhang et.al.|[2611.41697](http://arxiv.org/abs/2611.41697)|null|
+|**2026-11-30**|**Adapting Vision-Language-Action Policies to Moving Objects with Kinematic Residuals**|Aditya Parameshwaran et.al.|[2611.41679](http://arxiv.org/abs/2611.41679)|null|
+|**2026-11-30**|**RAAG: Training-Free Retrieval-Augmented Action Generation Guided by Gripper--Object Geometry from Successful Experience**|Jiaqi Li et.al.|[2611.41672](http://arxiv.org/abs/2611.41672)|null|
+|**2026-11-30**|**RAPID: Architecture-Agnostic Post-Training for Real-World Humanoid Manipulation**|Kun Song et.al.|[2611.41658](http://arxiv.org/abs/2611.41658)|null|
+|**2026-11-30**|**MIKASA-Robo-MMM: Evaluating Memory in Mobile Manipulation**|Georgii Volovikov et.al.|[2611.41642](http://arxiv.org/abs/2611.41642)|null|
+|**2026-11-30**|**Says Left, Reaches Right: Language and Action Diverge in a Hybrid VLA**|Aadi Palnitkar et.al.|[2611.41640](http://arxiv.org/abs/2611.41640)|null|
+|**2026-11-30**|**SkilledVLA: Integrating Classical Skills into Vision-Language-Action Models**|Rumi Loghmani et.al.|[2611.41634](http://arxiv.org/abs/2611.41634)|null|
+|**2026-11-30**|**Two Bits per Weight, One Demo per Task: Data-Efficient W2A4 Quantization of VLA Models**|Xuhong Qiu et.al.|[2611.41603](http://arxiv.org/abs/2611.41603)|null|
 |**2026-11-25**|**Cairn: Object-Centric 3D Trajectory Priors for Steering Frozen VLAs**|Agelos Kratimenos et.al.|[2611.34914](http://arxiv.org/abs/2611.34914)|null|
 |**2026-11-25**|**RePace: Reasoning about Demonstration Speedup for Faster Vision-Language-Action Policies**|Insup Lee et.al.|[2611.34864](http://arxiv.org/abs/2611.34864)|null|
 |**2026-11-25**|**Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents**|Yuxiang Lai et.al.|[2611.34778](http://arxiv.org/abs/2611.34778)|null|
@@ -334,7 +344,7 @@
 |**2026-05-19**|**RoVLA: Multi-Consistency Constraints for Robust Vision-Language-Action Models**|Jingzhou Luo et.al.|[2605.19678](http://arxiv.org/abs/2605.19678)|null|
 |**2026-05-19**|**The PARADIGM Project II: Characterising Nuclear and Diffuse Radio Components in Local U/LIRGs**|Geferson Lucatelli et.al.|[2605.19658](http://arxiv.org/abs/2605.19658)|null|
 
-<p align=right>(<a href=#updated-on-20261130>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
