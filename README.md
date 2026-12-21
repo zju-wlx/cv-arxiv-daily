@@ -1,4 +1,4 @@
-## Updated on 2026.12.16
+## Updated on 2026.12.21
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -12,6 +12,16 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-18**|**ReCo: Reactivating and Consolidating Skill Engrams for Continual Vision-Language-Action Learning**|Xinyuan Yuan et.al.|[2612.30528](http://arxiv.org/abs/2612.30528)|null|
+|**2026-12-18**|**Executable but Not Composable: Diagnosing Compositional Generalization Failures in Vision-Language-Action Models**|Zhaoyang Shi et.al.|[2612.30380](http://arxiv.org/abs/2612.30380)|null|
+|**2026-12-18**|**CrossMemVLA: Anchor-Event Memory Coupling for Vision-Language-Action Models**|Wei Chai et.al.|[2612.30283](http://arxiv.org/abs/2612.30283)|null|
+|**2026-12-18**|**CHARM: Benchmarking Capability-to-Harm Generalization in Generalist Robot Policies**|Zhengxian Huang et.al.|[2612.30271](http://arxiv.org/abs/2612.30271)|null|
+|**2026-12-18**|**R $^2$ -VLA: From Post-training to Representation Repair for Driving VLAs**|Tian Zhang et.al.|[2612.30211](http://arxiv.org/abs/2612.30211)|null|
+|**2026-12-18**|**Harnessing Frontier Models for Closed-Loop Driving**|Rodrigue de Schaetzen et.al.|[2612.30158](http://arxiv.org/abs/2612.30158)|null|
+|**2026-12-18**|**RelVerify: Detecting VLA Execution Failures via Task-Critical Relational State Specifications**|Hui Li et.al.|[2612.30140](http://arxiv.org/abs/2612.30140)|null|
+|**2026-12-18**|**One Advantage, Many Denoising Steps: Credit Assignment in Flow-VLA Reinforcement Learning**|Lang Qin et.al.|[2612.30083](http://arxiv.org/abs/2612.30083)|null|
+|**2026-12-18**|**RoLT: Robot Learning with Text**|Zhipeng Cai et.al.|[2612.30082](http://arxiv.org/abs/2612.30082)|null|
+|**2026-12-18**|**TacFRS: Plug-in Flow Reversal for High-Frequency Tactile Revision of VLA Models**|Chaoyi Liu et.al.|[2612.30045](http://arxiv.org/abs/2612.30045)|null|
 |**2026-12-15**|**Hierarchical Policy Learning for Dexterous Manipulation: Status and Future**|Yunsong Zhou et.al.|[2612.24999](http://arxiv.org/abs/2612.24999)|null|
 |**2026-12-15**|**Grounding Dexterous World Action Models in Physical Representations**|Chaojian Shi et.al.|[2612.24998](http://arxiv.org/abs/2612.24998)|null|
 |**2026-12-15**|**Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors**|Wenrui Xie et.al.|[2612.24864](http://arxiv.org/abs/2612.24864)|null|
@@ -374,7 +384,7 @@
 |**2026-05-19**|**RoVLA: Multi-Consistency Constraints for Robust Vision-Language-Action Models**|Jingzhou Luo et.al.|[2605.19678](http://arxiv.org/abs/2605.19678)|null|
 |**2026-05-19**|**The PARADIGM Project II: Characterising Nuclear and Diffuse Radio Components in Local U/LIRGs**|Geferson Lucatelli et.al.|[2605.19658](http://arxiv.org/abs/2605.19658)|null|
 
-<p align=right>(<a href=#updated-on-20261216>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
