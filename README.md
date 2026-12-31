@@ -1,4 +1,4 @@
-## Updated on 2026.12.28
+## Updated on 2026.12.31
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -12,6 +12,16 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-30**|**SPINE: A 3D-Stacked, Private Near-Memory Architecture for On-Robot Multi-Rate VLA Inference**|Weikai Xu et.al.|[2612.48608](http://arxiv.org/abs/2612.48608)|null|
+|**2026-12-30**|**When the Robot's Eye is Captured: Diagnosing and Suppressing Object-Anchored Visual Shortcuts in Deployed Robot Foundation Models**|Xiyue Xu et.al.|[2612.48454](http://arxiv.org/abs/2612.48454)|null|
+|**2026-12-30**|**Interject: Measuring the Value of Interrupting a Robot Policy**|Ziying Song et.al.|[2612.48327](http://arxiv.org/abs/2612.48327)|null|
+|**2026-12-30**|**CR-VLA: Compression-Robust Vision-Language-Action Models for Remote Deployment**|Chang Wu et.al.|[2612.48262](http://arxiv.org/abs/2612.48262)|null|
+|**2026-12-30**|**Adversarially Robust Failure Monitoring for Vision--Language--Action Policies**|Amirmohammad Farzaneh et.al.|[2612.48217](http://arxiv.org/abs/2612.48217)|null|
+|**2026-12-30**|**Characterizing and Predicting Stage Contention in Heterogeneous Vision-Language-Action Serving**|Jiyoung Jeong et.al.|[2612.47940](http://arxiv.org/abs/2612.47940)|null|
+|**2026-12-30**|**RoGeTA: A Hierarchical Real-to-Sim-to-Real Agentic AI Framework for General-Purpose Robotic Tasks**|Dooyeol Koh et.al.|[2612.47917](http://arxiv.org/abs/2612.47917)|null|
+|**2026-12-30**|**BasisMerge: Continual Merging of Vision-Language-Action Policies with Protected Singular Subspaces**|Weidong Wang et.al.|[2612.47872](http://arxiv.org/abs/2612.47872)|null|
+|**2026-12-30**|**Why does $π_0$ forget to speak? Model stitching locates different captioning failures in $π_0$ and $π_{0.5}$**|Raahim Arbaz et.al.|[2612.47722](http://arxiv.org/abs/2612.47722)|null|
+|**2026-12-30**|**Dobot Robotics: Lean Vision-Language Flow Matching for Whole-Body Humanoid Loco-Manipulation**|Jingsheng Shi et.al.|[2612.47654](http://arxiv.org/abs/2612.47654)|null|
 |**2026-12-24**|**WAM Beats VLA on Most Tasks in a Controlled Comparison**|Ying Wu et.al.|[2612.41454](http://arxiv.org/abs/2612.41454)|null|
 |**2026-12-24**|**Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections**|Jiho Choi et.al.|[2612.41273](http://arxiv.org/abs/2612.41273)|null|
 |**2026-12-24**|**MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs**|Yifan Chang et.al.|[2612.41128](http://arxiv.org/abs/2612.41128)|null|
@@ -394,7 +404,7 @@
 |**2026-05-19**|**RoVLA: Multi-Consistency Constraints for Robust Vision-Language-Action Models**|Jingzhou Luo et.al.|[2605.19678](http://arxiv.org/abs/2605.19678)|null|
 |**2026-05-19**|**The PARADIGM Project II: Characterising Nuclear and Diffuse Radio Components in Local U/LIRGs**|Geferson Lucatelli et.al.|[2605.19658](http://arxiv.org/abs/2605.19658)|null|
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
